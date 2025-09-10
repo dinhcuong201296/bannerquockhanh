@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kỷ niệm 80 năm Quốc khánh 2/9</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, rgba(44, 16, 200, 0.9) 0%, rgba(64, 29, 218, 0.9) 100%);
+        }
+        .flag-stripe {
+            height: 10px;
+        }
+        .flag-stripe.red {
+            background-color: #1e6de3;
+        }
+        .flag-stripe.yellow {
+            background-color: #ff00ff;
+        }
+        .timeline-item:before {
+            content: '';
+            position: absolute;
+            left: -20px;
+            top: 0;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #E31E24;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Flag Stripes -->
+    <div class="flag-stripe red w-full"></div>
+    <div class="flag-stripe yellow w-full"></div>
+
+    <!-- Hero Section -->
+    <div id="hero" class="hero-section text-white py-20 md:py-32 relative overflow-hidden">
+        <div class="absolute inset-0 z-0" id="vanta-bg"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">KỶ NIỆM 80 NĂM</h1>
+                <h2 class="text-3xl md:text-5xl font-bold mb-8">QUỐC KHÁNH 2/9 (1945 - 2025)</h2>
+                <p class="text-xl md:text-2xl mb-8">"Không có gì quý hơn độc lập, tự do"</p>
+                <div class="flex justify-center">
+                    <a href="#vnpt" class="bg-white text-red-600 px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition duration-300">
+                        VNPT Thi đua
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Historical Timeline -->
+    <div class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-red-600 mb-16" data-aos="fade-up">CHẶNG ĐƯỜNG LỊCH SỬ</h2>
+            
+            <div class="max-w-3xl mx-auto relative">
+                <div class="absolute left-8 md:left-1/2 h-full w-1 bg-red-600 transform -translate-x-1/2"></div>
+                
+                <div class="mb-12 pl-12 md:pl-0 md:pr-12 timeline-item relative" data-aos="fade-right">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-bold text-red-600 mb-2">1945</h3>
+                        <p class="text-gray-700">Ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa.</p>
+                    </div>
+                </div>
+                
+                <div class="mb-12 pl-12 md:pl-12 md:pr-0 timeline-item relative" data-aos="fade-left">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-bold text-red-600 mb-2">1954</h3>
+                        <p class="text-gray-700">Chiến thắng Điện Biên Phủ, kết thúc thời kỳ kháng chiến chống thực dân Pháp.</p>
+                    </div>
+                </div>
+                
+                <div class="mb-12 pl-12 md:pl-0 md:pr-12 timeline-item relative" data-aos="fade-right">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-bold text-red-600 mb-2">1975</h3>
+                        <p class="text-gray-700">Giải phóng miền Nam, thống nhất đất nước.</p>
+                    </div>
+                </div>
+                
+                <div class="mb-12 pl-12 md:pl-12 md:pr-0 timeline-item relative" data-aos="fade-left">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-bold text-red-600 mb-2">1986</h3>
+                        <p class="text-gray-700">Đổi mới kinh tế, mở ra thời kỳ phát triển mới cho đất nước.</p>
+                    </div>
+                </div>
+                
+                <div class="mb-12 pl-12 md:pl-0 md:pr-12 timeline-item relative" data-aos="fade-right">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-bold text-red-600 mb-2">2025</h3>
+                        <p class="text-gray-700">Kỷ niệm 80 năm Quốc khánh 2/9 - Việt Nam tiếp tục vững bước trên con đường hội nhập và phát triển.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- VNPT Section -->
+    <div id="vnpt" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-red-600 mb-4" data-aos="fade-up">VNPT THI ĐUA LẬP THÀNH TÍCH</h2>
+            <p class="text-center text-gray-600 max-w-3xl mx-auto mb-12" data-aos="fade-up">Chào mừng kỷ niệm 80 năm Quốc khánh 2/9</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md" data-aos="zoom-in">
+                    <div class="text-red-600 mb-4">
+                        <i data-feather="award" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Đổi mới sáng tạo</h3>
+                    <p class="text-gray-600">Cán bộ công nhân viên VNPT không ngừng nghiên cứu, ứng dụng công nghệ mới, nâng cao chất lượng dịch vụ viễn thông.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="text-red-600 mb-4">
+                        <i data-feather="users" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Phục vụ nhân dân</h3>
+                    <p class="text-gray-600">Nỗ lực mang đến các giải pháp công nghệ tiên tiến, góp phần xây dựng Chính phủ số, kinh tế số, xã hội số.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="text-red-600 mb-4">
+                        <i data-feather="flag" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Thành tích nổi bật</h3>
+                    <p class="text-gray-600">Đạt nhiều thành tựu trong phát triển hạ tầng số, góp phần đưa Việt Nam trở thành quốc gia có tốc độ phát triển công nghệ hàng đầu khu vực.</p>
+                </div>
+            </div>
+            
+            <div class="mt-16 bg-white rounded-lg shadow-lg overflow-hidden max-w-4xl mx-auto" data-aos="fade-up">
+                <div class="md:flex">
+                    <div class="md:w-1/2">
+                        <img src="http://static.photos/technology/640x360/10" alt="VNPT công nghệ" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-8 md:w-1/2">
+                        <h3 class="text-2xl font-bold text-red-600 mb-4">VNPT - Tiên phong chuyển đổi số</h3>
+                        <p class="text-gray-600 mb-4">Nhân dịp kỷ niệm 80 năm Quốc khánh, tập thể cán bộ công nhân viên VNPT đang tích cực thi đua lao động, sáng tạo với nhiều phong trào:</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-green-500 mr-2 mt-1"></i>
+                                <span>Thi đua hoàn thành vượt mức các chỉ tiêu kinh doanh</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-green-500 mr-2 mt-1"></i>
+                                <span>Đẩy mạnh ứng dụng công nghệ 4.0 vào sản xuất</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-green-500 mr-2 mt-1"></i>
+                                <span>Nâng cao chất lượng phục vụ khách hàng</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-green-500 mr-2 mt-1"></i>
+                                <span>Xây dựng các sản phẩm Make in Vietnam</span>
+                            </li>
+                        </ul>
+                        <button class="bg-red-600 text-white px-6 py-2 rounded-full hover:bg-red-700 transition duration-300">
+                            Xem thêm thành tích
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-2xl font-bold mb-2">KỶ NIỆM 80 NĂM QUỐC KHÁNH</h3>
+                    <p class="text-gray-400">2/9/1945 - 2/9/2025</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i data-feather="facebook"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i data-feather="twitter"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i data-feather="youtube"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <i data-feather="instagram"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2025 Đài viễn thông Quy Nhơn - VNPT NET3</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Vanta.js background
+        VANTA.WAVES({
+            el: "#vanta-bg",
+            color: 0xC8102E,
+            waveHeight: 20,
+            shininess: 50,
+            waveSpeed: 0.8,
+            zoom: 0.9
+        });
+
+        // Initialize AOS animation
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Initialize Feather Icons
+        feather.replace();
+    </script>
+</body>
+</html>
